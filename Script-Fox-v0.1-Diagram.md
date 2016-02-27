@@ -1,1 +1,1 @@
-![Script Fox v0.1 Diagram](https://github.com/gadgetfox/ScriptFox/blob/master/documents/scriptfoxv0.1diagram.tiff)
+![Script Fox v0.1 Diagram](http://imgur.com/eTU1xjQ)
