@@ -1,1 +1,1 @@
-![Script Fox v0.1 Diagram](http://imgur.com/eTU1xjQ)
+![](http://imgur.com/eTU1xjQ)
