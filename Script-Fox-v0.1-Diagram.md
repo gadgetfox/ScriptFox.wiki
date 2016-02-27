@@ -1,1 +1,1 @@
-![](http://imgur.com/eTU1xjQ)
+![](ScriptFox/images/scriptfoxv0.1diagram.jpg)
