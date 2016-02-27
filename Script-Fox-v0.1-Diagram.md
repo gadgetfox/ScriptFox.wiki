@@ -1,1 +1,1 @@
-![](ScriptFox/images/scriptfoxv0.1diagram.jpg)
+[[https://github.com/gadgetfox/ScriptFox/blob/master/images/scriptfoxv0.1diagram.jpg]]
